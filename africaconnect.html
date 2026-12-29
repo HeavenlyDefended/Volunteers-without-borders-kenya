@@ -29,7 +29,7 @@
         <img loading="lazy" src="assets/vwb-logo.png" alt="Volunteers Without Borders Kenya logo">
         <span>Volunteers Without Borders Kenya</span>
       </a>
-      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">Menu</button>
       <div class="nav-links" id="navLinks">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
@@ -39,7 +39,7 @@
         <a href="civiccanopy.html">CivicCanopy</a>
         <a href="rewards.html">Rewards</a>
         <a href="partners.html">Partners</a>
-        <a href="german-unlocked.html">Learn German</a>
+        <a href="language-boot-camp.html">Language Boot Camp</a>
         <a href="gallery.html">Gallery</a>
         <a href="contact.html">Contact</a>
         <a class="button" href="rewards.html">Support a project</a>
@@ -56,7 +56,7 @@
           <p>AfricaConnect is designed to foster learning mobility, innovation, and cooperation between Africa and the European Union. Through exchange, digital learning, scholarships, internships, and cultural collaboration, the initiative equips young people with globally relevant skills.</p>
         </div>
         <div class="detail-panel">
-          <h3>Key Components</h3><div class="learning-callout"><h3>German, Unlocked</h3><p>A free English-first German learning experience for workplace communication. Explore free A1 and A2 starter lessons and B1–C1 previews, test your understanding and build a revision sheet. No registration required during the pilot.</p><a class="button" href="german-unlocked.html">Learn German free</a></div>
+          <h3>Key Components</h3><div class="learning-callout"><h3>Language Boot Camp</h3><p>Explore Basic German (German, Unlocked) and Kiswahili Sanifu in English, with original practice, quick challenges and printable revision notes. Both learning paths are free during the pilot, with no registration required.</p><a class="button" href="language-boot-camp.html">Choose a language</a></div>
           <div class="mini-grid">
             <div class="mini-card">
               <strong>Youth exchange programs</strong>
@@ -153,5 +153,5 @@
 
     revealWithObserver();
   </script>
-</body>
+<script>document.addEventListener("keydown",function(e){if(e.key==="Escape"){const nav=document.getElementById("navLinks"),b=document.querySelector(".menu-toggle");if(nav&&b&&nav.classList.contains("open")){nav.classList.remove("open");b.setAttribute("aria-expanded","false");b.focus();}}});</script></body>
 </html>
